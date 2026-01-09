@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/onewi/Desktop/qwerty/mlruns/907847103363170298/e6ed1aec567d411f8f9b6d8382aa99b9/artifacts
+end_time: 1767998993961
+entry_point_name: ''
+experiment_id: '907847103363170298'
+lifecycle_stage: active
+run_id: e6ed1aec567d411f8f9b6d8382aa99b9
+run_name: ts_run_20260110_011918
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1767997158486
+status: 3
+tags: []
+user_id: onewi

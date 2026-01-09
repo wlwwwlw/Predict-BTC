@@ -1,0 +1,20 @@
+artifact_path: file:///C:/Users/onewi/Desktop/qwerty/mlruns/907847103363170298/models/m-581d7b0d0eaa4fc1a0c6a9e5c3d1dd5e/artifacts
+flavors:
+  python_function:
+    data: model.statsmodels
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.statsmodels
+    python_version: 3.13.7
+  statsmodels:
+    code: null
+    data: model.statsmodels
+    statsmodels_version: 0.14.6
+mlflow_version: 3.5.0
+model_id: m-581d7b0d0eaa4fc1a0c6a9e5c3d1dd5e
+model_size_bytes: 59212110
+model_uuid: m-581d7b0d0eaa4fc1a0c6a9e5c3d1dd5e
+prompts: null
+run_id: e6ed1aec567d411f8f9b6d8382aa99b9
+utc_time_created: '2026-01-09 22:49:39.441027'

@@ -1,0 +1,5 @@
+mlflow==3.5.0
+numpy==2.3.4
+pandas==2.3.3
+scipy==1.16.2
+statsmodels==0.14.6

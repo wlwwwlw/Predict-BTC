@@ -1,0 +1,50 @@
+[
+  {
+    "iteration": 2,
+    "trigger_rmse": 4359.35456647161,
+    "threshold": 3158.418971110741,
+    "train_size": 10507
+  },
+  {
+    "iteration": 3,
+    "trigger_rmse": 4287.801314964277,
+    "threshold": 3158.418971110741,
+    "train_size": 11382
+  },
+  {
+    "iteration": 4,
+    "trigger_rmse": 5450.170749949478,
+    "threshold": 3158.418971110741,
+    "train_size": 12257
+  },
+  {
+    "iteration": 6,
+    "trigger_rmse": 14584.672183607896,
+    "threshold": 3158.418971110741,
+    "train_size": 14007
+  },
+  {
+    "iteration": 7,
+    "trigger_rmse": 7188.988076005395,
+    "threshold": 3158.418971110741,
+    "train_size": 14882
+  },
+  {
+    "iteration": 8,
+    "trigger_rmse": 4401.962812181585,
+    "threshold": 3158.418971110741,
+    "train_size": 15757
+  },
+  {
+    "iteration": 9,
+    "trigger_rmse": 11980.650113279682,
+    "threshold": 3158.418971110741,
+    "train_size": 16632
+  },
+  {
+    "iteration": 10,
+    "trigger_rmse": 3781.168185623428,
+    "threshold": 3158.418971110741,
+    "train_size": 17507
+  }
+]

@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/onewi/Desktop/qwerty/mlruns/907847103363170298/models/m-581d7b0d0eaa4fc1a0c6a9e5c3d1dd5e/artifacts
+creation_timestamp: 1767998979097
+experiment_id: '907847103363170298'
+last_updated_timestamp: 1767998993910
+model_id: m-581d7b0d0eaa4fc1a0c6a9e5c3d1dd5e
+model_type: null
+name: model
+source_run_id: e6ed1aec567d411f8f9b6d8382aa99b9
+status: 2
+status_message: null

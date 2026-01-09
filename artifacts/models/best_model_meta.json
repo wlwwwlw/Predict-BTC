@@ -1,0 +1,10 @@
+{
+  "best_model": "ARIMA",
+  "final_rmse": 7188.988076005395,
+  "rmse_threshold": 3158.418971110741,
+  "train_size_final": 17507,
+  "timestamp": "2026-01-10T01:49:38.551361",
+  "mlflow_run_id": "e6ed1aec567d411f8f9b6d8382aa99b9",
+  "mlflow_logged_as": "mlflow.statsmodels",
+  "artifact_path": "model"
+}

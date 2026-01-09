@@ -1,0 +1,37 @@
+[
+  {
+    "iteration": 2,
+    "action": "model_switch",
+    "from": "SARIMA",
+    "to": "ARIMA",
+    "new_rmse": 4359.35456647161
+  },
+  {
+    "iteration": 3,
+    "action": "model_switch",
+    "from": "ARIMA",
+    "to": "SARIMA",
+    "new_rmse": 4287.801314964277
+  },
+  {
+    "iteration": 4,
+    "action": "model_switch",
+    "from": "SARIMA",
+    "to": "ARIMA",
+    "new_rmse": 5450.170749949478
+  },
+  {
+    "iteration": 5,
+    "action": "model_switch",
+    "from": "ARIMA",
+    "to": "LSTM",
+    "new_rmse": 2598.5663712248606
+  },
+  {
+    "iteration": 7,
+    "action": "model_switch",
+    "from": "LSTM",
+    "to": "ARIMA",
+    "new_rmse": 7188.988076005395
+  }
+]
